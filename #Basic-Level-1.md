@@ -36,7 +36,6 @@ How will you access all elements of the following array using loops?
 
 
 ``                                           let arr = [1, 2, 3, 4, 5, 6, 7]
-
 ``
 
 ## Answer:
