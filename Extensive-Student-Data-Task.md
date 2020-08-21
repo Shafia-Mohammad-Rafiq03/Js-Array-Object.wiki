@@ -115,5 +115,7 @@ for(i=0; i<students.length; i++){
 ```
 
 
+2.Print names of female students only.
+
 
 
