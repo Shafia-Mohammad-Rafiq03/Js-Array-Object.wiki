@@ -145,5 +145,13 @@ students.forEach(element => {
 ```
 
 
+4.Print names of students who have passed the admission test. Passing marks are 50.
+
+
+## Answer:04
+
+
+
+
 
 
