@@ -117,5 +117,33 @@ for(i=0; i<students.length; i++){
 
 2.Print names of female students only.
 
+## Answer:02
+
+
+```
+students.forEach(element => {
+    if (element.gender == "female") {
+        console.log(element.name)
+    }
+})
+
+```
+
+
+3.Print names of male students only.
+
+
+## Answer:03
+
+```
+students.forEach(element => {
+    if (element.gender == "male") {
+        console.log(element.name)
+    }
+})
+
+```
+
+
 
 
